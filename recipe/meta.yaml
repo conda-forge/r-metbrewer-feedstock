@@ -3,7 +3,7 @@
 
 package:
   name: r-metbrewer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e7be2881416d909672462d49c6cc82aa63132423102765f3208036967e79a174
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
